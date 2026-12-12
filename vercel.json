@@ -1,0 +1,9 @@
+{
+    "redirects": [
+          {
+                  "source": "/(.*)",
+                  "destination": "https://muse.ai/s/app-de-agendamentos-space-xkxn6xdlxk1e5xixa/qOW0e1WazQjKwPL3nlNnbq0JkXr5xxyUCt3KxEdp1ws",
+                  "permanent": false
+          }
+    ]
+}
